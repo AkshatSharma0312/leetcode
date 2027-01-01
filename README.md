@@ -45,6 +45,7 @@
 | [0009-palindrome-number](https://github.com/AkshatSharma0312/leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/AkshatSharma0312/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AkshatSharma0312/leetcode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/AkshatSharma0312/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/AkshatSharma0312/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/AkshatSharma0312/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/AkshatSharma0312/leetcode/tree/master/0070-climbing-stairs) |
@@ -77,6 +78,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AkshatSharma0312/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/AkshatSharma0312/leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/AkshatSharma0312/leetcode/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/AkshatSharma0312/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/AkshatSharma0312/leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/AkshatSharma0312/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/AkshatSharma0312/leetcode/tree/master/0066-plus-one) |
@@ -296,6 +298,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/AkshatSharma0312/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/AkshatSharma0312/leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/AkshatSharma0312/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/AkshatSharma0312/leetcode/tree/master/0074-search-a-2d-matrix) |
